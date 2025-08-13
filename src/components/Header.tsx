@@ -26,7 +26,7 @@ function Header(props: HeaderInterface) {
    return (
       <Container className={bgColor ? bgColor : ""}>
          <Link to="/">
-            <img src="/images/logo.svg"></img>
+            <img src="/images/logo.png"></img>
          </Link>
          <Menu className="flex gap-2">
             {cars.map((car) => (
