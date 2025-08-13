@@ -1,4 +1,4 @@
-React App with Redux Toolkit
+Car Marketplace
 
 This project is a React application configured with Redux and Redux Toolkit for state management.
 Available Scripts
@@ -24,12 +24,11 @@ Note: This is a one-way operation. After ejecting, you cannot go back.
 
 This command copies the configuration files (Webpack, Babel, ESLint, etc.) into your project, giving you full control over them.
 
-    Ejecting is optional and typically unnecessary for most small and medium-sized deployments.
-
+Ejecting is optional and typically unnecessary for most small and medium-sized deployments.
 Learn More
 
     React Documentation
 
     Redux Documentation
 
-    Redux Toolkit Documentation# CARSMARKET
+    Redux Toolkit Documentation
